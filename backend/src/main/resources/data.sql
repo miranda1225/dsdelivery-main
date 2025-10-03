@@ -1,32 +1,36 @@
-INSERT INTO tb_product (name, price, image_Uri, description) VALUES ('Pizza Bacon', 49.9, 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/pizza_bacon.jpg', 'Pizza de bacon com mussarela, orégano, molho especial e tempero da casa.');
-INSERT INTO tb_product (name, price, image_Uri, description) VALUES ('Pizza Moda da Casa', 59.9, 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/pizza_moda.jpg', 'Pizza à moda da casa, com molho especial e todos ingredientes básicos, e queijo à sua escolha.');
-INSERT INTO tb_product (name, price, image_Uri, description) VALUES ('Pizza Portuguesa', 45.0, 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/pizza_portuguesa.jpg', 'Pizza Portuguesa com molho especial, mussarela, presunto, ovos e especiarias.');
-INSERT INTO tb_product (name, price, image_Uri, description) VALUES ('Risoto de Carne', 52.0, 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/risoto_carne.jpg', 'Risoto de carne com especiarias e um delicioso molho de acompanhamento.');
-INSERT INTO tb_product (name, price, image_Uri, description) VALUES ('Risoto Funghi', 59.95, 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/risoto_funghi.jpg', 'Risoto Funghi feito com ingredientes finos e o toque especial do chef.');
-INSERT INTO tb_product (name, price, image_Uri, description) VALUES ('Macarrão Espaguete', 35.9, 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/macarrao_espaguete.jpg', 'Macarrão fresco espaguete com molho especial e tempero da casa.');
-INSERT INTO tb_product (name, price, image_Uri, description) VALUES ('Macarrão Fusili', 38.0, 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/macarrao_fusili.jpg', 'Macarrão fusili com toque do chef e especiarias.');
-INSERT INTO tb_product (name, price, image_Uri, description) VALUES ('Macarrão Penne', 37.9, 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/macarrao_penne.jpg', 'Macarrão penne fresco ao dente com tempero especial.');
+-- Products
+INSERT INTO tb_product (name, price, description, image_Uri) VALUES
+('Apple', 2.99, 'Fresh red apples, sold by the pound.',
+'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/apple.jpg'),
+('Milk', 3.50, 'Organic whole milk, 1L bottle.',
+'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/milk.jpg'),
+('Rice', 12.00, 'Premium jasmine rice, 5kg pack.',
+'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/rice.jpg'),
+('Bread', 4.20, 'Whole wheat bread loaf, baked fresh daily.',
+'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/bread.jpg'),
+('Eggs', 5.10, 'Free-range large eggs, dozen.',
+'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/eggs.jpg'),
+('Cheese', 6.90, 'Cheddar cheese block, 500g.',
+'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/cheese.jpg'),
+('Chicken Breast', 9.99, 'Fresh boneless chicken breast, 1kg.',
+'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/chicken.jpg'),
+('Orange Juice', 4.75, '100% pure squeezed orange juice, 1L.',
+'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/orange-juice.jpg');
 
-INSERT INTO tb_order (status, latitude, longitude, address, moment) VALUES (0, -23.561680, -46.656139, 'Avenida Paulista, 1500', TIMESTAMP WITH TIME ZONE '2021-01-01T10:00:00Z');
-INSERT INTO tb_order (status, latitude, longitude, address, moment) VALUES (1, -22.946779, -43.217753, 'Avenida Paulista, 1500', TIMESTAMP WITH TIME ZONE '2021-01-01T15:00:00Z');
-INSERT INTO tb_order (status, latitude, longitude, address, moment) VALUES (0, -25.439787, -49.237759, 'Avenida Paulista, 1500', TIMESTAMP WITH TIME ZONE '2021-01-01T16:00:00Z');
-INSERT INTO tb_order (status, latitude, longitude, address, moment) VALUES (0, -23.561680, -46.656139, 'Avenida Paulista, 1500', TIMESTAMP WITH TIME ZONE '2021-01-01T12:00:00Z');
-INSERT INTO tb_order (status, latitude, longitude, address, moment) VALUES (1, -23.561680, -46.656139, 'Avenida Paulista, 1500', TIMESTAMP WITH TIME ZONE '2021-01-01T08:00:00Z');
-INSERT INTO tb_order (status, latitude, longitude, address, moment) VALUES (0, -23.561680, -46.656139, 'Avenida Paulista, 1500', TIMESTAMP WITH TIME ZONE '2021-01-01T14:00:00Z');
-INSERT INTO tb_order (status, latitude, longitude, address, moment) VALUES (0, -23.561680, -46.656139, 'Avenida Paulista, 1500', TIMESTAMP WITH TIME ZONE '2021-01-01T09:00:00Z');
+-- Orders
+INSERT INTO tb_order (status, latitude, longitude, address, moment) VALUES
+(0, -23.561680, -46.656139, '123 Main St, New York, NY', TIMESTAMP 
+'2025-01-01 10:00:00'),
+(1, -22.946779, -43.217753, '456 Park Ave, San Francisco, CA', TIMESTAMP 
+'2025-01-01 15:00:00'),
+(0, -25.439787, -49.237759, '789 Sunset Blvd, Los Angeles, CA', TIMESTAMP 
+'2025-01-01 16:00:00'),
+(0, -23.561680, -46.656139, '101 Market St, Boston, MA', TIMESTAMP 
+'2025-01-01 12:00:00'),
+(1, -23.561680, -46.656139, '202 Broadway, Seattle, WA', TIMESTAMP 
+'2025-01-01 08:00:00'),
+(0, -23.561680, -46.656139, '303 King Rd, Chicago, IL', TIMESTAMP 
+'2025-01-01 14:00:00'),
+(0, -23.561680, -46.656139, '404 Queen St, Miami, FL', TIMESTAMP 
+'2025-01-01 09:00:00');
 
-INSERT INTO tb_order_product (order_id, product_id) VALUES (1 , 1);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (1 , 4);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (2 , 2);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (2 , 5);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (2 , 8);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (3 , 3);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (3 , 4);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (4 , 2);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (4 , 6);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (5 , 4);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (5 , 6);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (6 , 5);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (6 , 1);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (7 , 7);
-INSERT INTO tb_order_product (order_id, product_id) VALUES (7 , 5);
