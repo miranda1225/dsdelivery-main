@@ -1,0 +1,203 @@
+[[1;34mINFO[m] Error stacktraces are turned on.
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36mcom.devsuperior:dsdelivery[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding dsdelivery 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m>>> [0;32mspring-boot-maven-plugin:2.4.1:run[m [1m(default-cli)[0;1m > [0;1mtest-compile[m @ [36mdsdelivery[0;1m >>>[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.2.0:resources[m [1m(default-resources)[m @ [36mdsdelivery[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered properties files.
+[[1;34mINFO[m] Copying 3 resources
+[[1;34mINFO[m] Copying 1 resource
+[[1;34mINFO[m] The encoding used to copy filtered properties files have not been set. This means that the same encoding will be used to copy filtered properties files as when copying other filtered resources. This might not be what you want! Run your build with --debug to see which files might be affected. Read more at https://maven.apache.org/plugins/maven-resources-plugin/examples/filtering-properties-files.html
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mdsdelivery[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.2.0:testResources[m [1m(default-testResources)[m @ [36mdsdelivery[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered properties files.
+[[1;34mINFO[m] skip non existing resourceDirectory /Users/miranda/dsdelivery-main/backend/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:testCompile[m [1m(default-testCompile)[m @ [36mdsdelivery[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m<<< [0;32mspring-boot-maven-plugin:2.4.1:run[m [1m(default-cli)[0;1m < [0;1mtest-compile[m @ [36mdsdelivery[0;1m <<<[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot-maven-plugin:2.4.1:run[m [1m(default-cli)[m @ [36mdsdelivery[0;1m ---[m
+[[1;34mINFO[m] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+[32m :: Spring Boot :: [39m              [2m (v2.4.1)[0;39m
+
+[2m2025-10-03 13:29:22.574[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mcom.devsuperior.DsdeliveryApplication   [0;39m [2m:[0;39m Starting DsdeliveryApplication using Java 24 on mirandadeMacBook-Air.local with PID 97246 (/Users/miranda/dsdelivery-main/backend/target/classes started by miranda in /Users/miranda/dsdelivery-main/backend)
+[2m2025-10-03 13:29:22.575[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mcom.devsuperior.DsdeliveryApplication   [0;39m [2m:[0;39m The following profiles are active: test
+[2m2025-10-03 13:29:22.781[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36m.s.d.r.c.RepositoryConfigurationDelegate[0;39m [2m:[0;39m Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2m2025-10-03 13:29:22.785[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36m.s.d.r.c.RepositoryConfigurationDelegate[0;39m [2m:[0;39m Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/Users/miranda/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/9.0.41/tomcat-embed-core-9.0.41.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[2m2025-10-03 13:29:22.979[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mo.s.b.w.embedded.tomcat.TomcatWebServer [0;39m [2m:[0;39m Tomcat initialized with port(s): 8081 (http)
+[2m2025-10-03 13:29:22.983[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mo.apache.catalina.core.StandardService  [0;39m [2m:[0;39m Starting service [Tomcat]
+[2m2025-10-03 13:29:22.984[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36morg.apache.catalina.core.StandardEngine [0;39m [2m:[0;39m Starting Servlet engine: [Apache Tomcat/9.0.41]
+[2m2025-10-03 13:29:23.012[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mo.a.c.c.C.[Tomcat].[localhost].[/]      [0;39m [2m:[0;39m Initializing Spring embedded WebApplicationContext
+[2m2025-10-03 13:29:23.012[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mw.s.c.ServletWebServerApplicationContext[0;39m [2m:[0;39m Root WebApplicationContext: initialization completed in 419 ms
+[2m2025-10-03 13:29:23.029[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mcom.zaxxer.hikari.HikariDataSource      [0;39m [2m:[0;39m HikariPool-1 - Starting...
+[2m2025-10-03 13:29:23.100[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mcom.zaxxer.hikari.HikariDataSource      [0;39m [2m:[0;39m HikariPool-1 - Start completed.
+[2m2025-10-03 13:29:23.102[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mo.s.b.a.h2.H2ConsoleAutoConfiguration   [0;39m [2m:[0;39m H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+[2m2025-10-03 13:29:23.148[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mo.hibernate.jpa.internal.util.LogHelper [0;39m [2m:[0;39m HHH000204: Processing PersistenceUnitInfo [name: default]
+[2m2025-10-03 13:29:23.170[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36morg.hibernate.Version                   [0;39m [2m:[0;39m HHH000412: Hibernate ORM core version 5.4.25.Final
+[2m2025-10-03 13:29:23.221[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mo.hibernate.annotations.common.Version  [0;39m [2m:[0;39m HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2m2025-10-03 13:29:23.261[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36morg.hibernate.dialect.Dialect           [0;39m [2m:[0;39m HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+[2m2025-10-03 13:29:23.336[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mo.h.e.t.j.p.i.JtaPlatformInitiator      [0;39m [2m:[0;39m HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2m2025-10-03 13:29:23.339[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mj.LocalContainerEntityManagerFactoryBean[0;39m [2m:[0;39m Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2m2025-10-03 13:29:23.344[0;39m [33m WARN[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mConfigServletWebServerApplicationContext[0;39m [2m:[0;39m Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Initialization of bean failed; nested exception is org.springframework.jdbc.datasource.init.ScriptStatementFailedException: Failed to execute SQL script statement #1 of URL [file:/Users/miranda/dsdelivery-main/backend/target/classes/data.sql]: INSERT INTO tb_product (name, price, description, image_Uri) VALUES ('Apple', 2.99, 'Fresh red apples, sold by the pound.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/apple.jpg'), ('Milk', 3.50, 'Organic whole milk, 1L bottle.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/milk.jpg'), ('Rice', 12.00, 'Premium jasmine rice, 5kg pack.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/rice.jpg'), ('Bread', 4.20, 'Whole wheat bread loaf, baked fresh daily.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/bread.jpg'), ('Eggs', 5.10, 'Free-range large eggs, dozen.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/eggs.jpg'), ('Cheese', 6.90, 'Cheddar cheese block, 500g.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/cheese.jpg'), ('Chicken Breast', 9.99, 'Fresh boneless chicken breast, 1kg.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/chicken.jpg'), ('Orange Juice', 4.75, '100% pure squeezed orange juice, 1L.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/orange-juice.jpg'); nested exception is org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_PRODUCT" not found; SQL statement:
+INSERT INTO tb_product (name, price, description, image_Uri) VALUES ('Apple', 2.99, 'Fresh red apples, sold by the pound.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/apple.jpg'), ('Milk', 3.50, 'Organic whole milk, 1L bottle.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/milk.jpg'), ('Rice', 12.00, 'Premium jasmine rice, 5kg pack.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/rice.jpg'), ('Bread', 4.20, 'Whole wheat bread loaf, baked fresh daily.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/bread.jpg'), ('Eggs', 5.10, 'Free-range large eggs, dozen.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/eggs.jpg'), ('Cheese', 6.90, 'Cheddar cheese block, 500g.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/cheese.jpg'), ('Chicken Breast', 9.99, 'Fresh boneless chicken breast, 1kg.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/chicken.jpg'), ('Orange Juice', 4.75, '100% pure squeezed orange juice, 1L.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/orange-juice.jpg') [42102-200]
+[2m2025-10-03 13:29:23.344[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mcom.zaxxer.hikari.HikariDataSource      [0;39m [2m:[0;39m HikariPool-1 - Shutdown initiated...
+[2m2025-10-03 13:29:23.345[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mcom.zaxxer.hikari.HikariDataSource      [0;39m [2m:[0;39m HikariPool-1 - Shutdown completed.
+[2m2025-10-03 13:29:23.345[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mo.apache.catalina.core.StandardService  [0;39m [2m:[0;39m Stopping service [Tomcat]
+[2m2025-10-03 13:29:23.349[0;39m [32m INFO[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mConditionEvaluationReportLoggingListener[0;39m [2m:[0;39m 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+[2m2025-10-03 13:29:23.354[0;39m [31mERROR[0;39m [35m97246[0;39m [2m---[0;39m [2m[           main][0;39m [36mo.s.boot.SpringApplication              [0;39m [2m:[0;39m Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Initialization of bean failed; nested exception is org.springframework.jdbc.datasource.init.ScriptStatementFailedException: Failed to execute SQL script statement #1 of URL [file:/Users/miranda/dsdelivery-main/backend/target/classes/data.sql]: INSERT INTO tb_product (name, price, description, image_Uri) VALUES ('Apple', 2.99, 'Fresh red apples, sold by the pound.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/apple.jpg'), ('Milk', 3.50, 'Organic whole milk, 1L bottle.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/milk.jpg'), ('Rice', 12.00, 'Premium jasmine rice, 5kg pack.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/rice.jpg'), ('Bread', 4.20, 'Whole wheat bread loaf, baked fresh daily.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/bread.jpg'), ('Eggs', 5.10, 'Free-range large eggs, dozen.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/eggs.jpg'), ('Cheese', 6.90, 'Cheddar cheese block, 500g.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/cheese.jpg'), ('Chicken Breast', 9.99, 'Fresh boneless chicken breast, 1kg.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/chicken.jpg'), ('Orange Juice', 4.75, '100% pure squeezed orange juice, 1L.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/orange-juice.jpg'); nested exception is org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_PRODUCT" not found; SQL statement:
+INSERT INTO tb_product (name, price, description, image_Uri) VALUES ('Apple', 2.99, 'Fresh red apples, sold by the pound.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/apple.jpg'), ('Milk', 3.50, 'Organic whole milk, 1L bottle.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/milk.jpg'), ('Rice', 12.00, 'Premium jasmine rice, 5kg pack.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/rice.jpg'), ('Bread', 4.20, 'Whole wheat bread loaf, baked fresh daily.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/bread.jpg'), ('Eggs', 5.10, 'Free-range large eggs, dozen.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/eggs.jpg'), ('Cheese', 6.90, 'Cheddar cheese block, 500g.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/cheese.jpg'), ('Chicken Breast', 9.99, 'Fresh boneless chicken breast, 1kg.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/chicken.jpg'), ('Orange Juice', 4.75, '100% pure squeezed orange juice, 1L.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/orange-juice.jpg') [42102-200]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:617) ~[spring-beans-5.3.2.jar:5.3.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:531) ~[spring-beans-5.3.2.jar:5.3.2]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335) ~[spring-beans-5.3.2.jar:5.3.2]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-5.3.2.jar:5.3.2]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333) ~[spring-beans-5.3.2.jar:5.3.2]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208) ~[spring-beans-5.3.2.jar:5.3.2]
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1159) ~[spring-context-5.3.2.jar:5.3.2]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:913) ~[spring-context-5.3.2.jar:5.3.2]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:588) ~[spring-context-5.3.2.jar:5.3.2]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:144) ~[spring-boot-2.4.1.jar:2.4.1]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:767) ~[spring-boot-2.4.1.jar:2.4.1]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:759) ~[spring-boot-2.4.1.jar:2.4.1]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:426) ~[spring-boot-2.4.1.jar:2.4.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:326) ~[spring-boot-2.4.1.jar:2.4.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1309) ~[spring-boot-2.4.1.jar:2.4.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1298) ~[spring-boot-2.4.1.jar:2.4.1]
+	at com.devsuperior.DsdeliveryApplication.main(DsdeliveryApplication.java:10) ~[classes/:na]
+Caused by: org.springframework.jdbc.datasource.init.ScriptStatementFailedException: Failed to execute SQL script statement #1 of URL [file:/Users/miranda/dsdelivery-main/backend/target/classes/data.sql]: INSERT INTO tb_product (name, price, description, image_Uri) VALUES ('Apple', 2.99, 'Fresh red apples, sold by the pound.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/apple.jpg'), ('Milk', 3.50, 'Organic whole milk, 1L bottle.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/milk.jpg'), ('Rice', 12.00, 'Premium jasmine rice, 5kg pack.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/rice.jpg'), ('Bread', 4.20, 'Whole wheat bread loaf, baked fresh daily.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/bread.jpg'), ('Eggs', 5.10, 'Free-range large eggs, dozen.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/eggs.jpg'), ('Cheese', 6.90, 'Cheddar cheese block, 500g.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/cheese.jpg'), ('Chicken Breast', 9.99, 'Fresh boneless chicken breast, 1kg.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/chicken.jpg'), ('Orange Juice', 4.75, '100% pure squeezed orange juice, 1L.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/orange-juice.jpg'); nested exception is org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_PRODUCT" not found; SQL statement:
+INSERT INTO tb_product (name, price, description, image_Uri) VALUES ('Apple', 2.99, 'Fresh red apples, sold by the pound.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/apple.jpg'), ('Milk', 3.50, 'Organic whole milk, 1L bottle.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/milk.jpg'), ('Rice', 12.00, 'Premium jasmine rice, 5kg pack.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/rice.jpg'), ('Bread', 4.20, 'Whole wheat bread loaf, baked fresh daily.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/bread.jpg'), ('Eggs', 5.10, 'Free-range large eggs, dozen.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/eggs.jpg'), ('Cheese', 6.90, 'Cheddar cheese block, 500g.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/cheese.jpg'), ('Chicken Breast', 9.99, 'Fresh boneless chicken breast, 1kg.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/chicken.jpg'), ('Orange Juice', 4.75, '100% pure squeezed orange juice, 1L.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/orange-juice.jpg') [42102-200]
+	at org.springframework.jdbc.datasource.init.ScriptUtils.executeSqlScript(ScriptUtils.java:622) ~[spring-jdbc-5.3.2.jar:5.3.2]
+	at org.springframework.jdbc.datasource.init.ResourceDatabasePopulator.populate(ResourceDatabasePopulator.java:254) ~[spring-jdbc-5.3.2.jar:5.3.2]
+	at org.springframework.jdbc.datasource.init.DatabasePopulatorUtils.execute(DatabasePopulatorUtils.java:49) ~[spring-jdbc-5.3.2.jar:5.3.2]
+	at org.springframework.boot.autoconfigure.jdbc.DataSourceInitializer.runScripts(DataSourceInitializer.java:202) ~[spring-boot-autoconfigure-2.4.1.jar:2.4.1]
+	at org.springframework.boot.autoconfigure.jdbc.DataSourceInitializer.initSchema(DataSourceInitializer.java:119) ~[spring-boot-autoconfigure-2.4.1.jar:2.4.1]
+	at org.springframework.boot.autoconfigure.jdbc.DataSourceInitializerInvoker.onApplicationEvent(DataSourceInitializerInvoker.java:91) ~[spring-boot-autoconfigure-2.4.1.jar:2.4.1]
+	at org.springframework.boot.autoconfigure.jdbc.DataSourceInitializerInvoker.onApplicationEvent(DataSourceInitializerInvoker.java:38) ~[spring-boot-autoconfigure-2.4.1.jar:2.4.1]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.doInvokeListener(SimpleApplicationEventMulticaster.java:172) ~[spring-context-5.3.2.jar:5.3.2]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.invokeListener(SimpleApplicationEventMulticaster.java:165) ~[spring-context-5.3.2.jar:5.3.2]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:139) ~[spring-context-5.3.2.jar:5.3.2]
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:426) ~[spring-context-5.3.2.jar:5.3.2]
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:383) ~[spring-context-5.3.2.jar:5.3.2]
+	at org.springframework.boot.autoconfigure.orm.jpa.DataSourceInitializedPublisher.publishEventIfRequired(DataSourceInitializedPublisher.java:110) ~[spring-boot-autoconfigure-2.4.1.jar:2.4.1]
+	at org.springframework.boot.autoconfigure.orm.jpa.DataSourceInitializedPublisher.postProcessAfterInitialization(DataSourceInitializedPublisher.java:101) ~[spring-boot-autoconfigure-2.4.1.jar:2.4.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyBeanPostProcessorsAfterInitialization(AbstractAutowireCapableBeanFactory.java:444) ~[spring-beans-5.3.2.jar:5.3.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1792) ~[spring-beans-5.3.2.jar:5.3.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:609) ~[spring-beans-5.3.2.jar:5.3.2]
+	... 16 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_PRODUCT" not found; SQL statement:
+INSERT INTO tb_product (name, price, description, image_Uri) VALUES ('Apple', 2.99, 'Fresh red apples, sold by the pound.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/apple.jpg'), ('Milk', 3.50, 'Organic whole milk, 1L bottle.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/milk.jpg'), ('Rice', 12.00, 'Premium jasmine rice, 5kg pack.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/rice.jpg'), ('Bread', 4.20, 'Whole wheat bread loaf, baked fresh daily.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/bread.jpg'), ('Eggs', 5.10, 'Free-range large eggs, dozen.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/eggs.jpg'), ('Cheese', 6.90, 'Cheddar cheese block, 500g.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/cheese.jpg'), ('Chicken Breast', 9.99, 'Fresh boneless chicken breast, 1kg.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/chicken.jpg'), ('Orange Juice', 4.75, '100% pure squeezed orange juice, 1L.', 'https://raw.githubusercontent.com/devsuperior/sds2/master/assets/orange-juice.jpg') [42102-200]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:453) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:429) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.message.DbException.get(DbException.java:205) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.message.DbException.get(DbException.java:181) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.command.Parser.readTableOrView(Parser.java:7628) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.command.Parser.readTableOrView(Parser.java:7599) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.command.Parser.parseInsert(Parser.java:1747) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.command.Parser.parsePrepared(Parser.java:954) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.command.Parser.parse(Parser.java:843) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.command.Parser.parse(Parser.java:815) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.command.Parser.prepareCommand(Parser.java:738) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.engine.Session.prepareLocal(Session.java:657) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.engine.Session.prepareCommand(Session.java:595) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1235) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:212) ~[h2-1.4.200.jar:1.4.200]
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:201) ~[h2-1.4.200.jar:1.4.200]
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95) ~[HikariCP-3.4.5.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-3.4.5.jar:na]
+	at org.springframework.jdbc.datasource.init.ScriptUtils.executeSqlScript(ScriptUtils.java:601) ~[spring-jdbc-5.3.2.jar:5.3.2]
+	... 32 common frames omitted
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  1.583 s
+[[1;34mINFO[m] Finished at: 2025-10-03T13:29:23-07:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.springframework.boot:spring-boot-maven-plugin:2.4.1:run[m [1m(default-cli)[m on project [36mdsdelivery[m: [1;31mApplication finished with exit code: 1[m -> [1m[Help 1][m
+[1;31morg.apache.maven.lifecycle.LifecycleExecutionException[m: [1;31mFailed to execute goal [32morg.springframework.boot:spring-boot-maven-plugin:2.4.1:run[m [1m(default-cli)[m on project [36mdsdelivery[m: [1;31mApplication finished with exit code: 1[m[m
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:215[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:156[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:148[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:117[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:81[m)
+    [1mat[m org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build ([1mSingleThreadedBuilder.java:56[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleStarter.execute ([1mLifecycleStarter.java:128[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:305[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:192[m)
+    [1mat[m org.apache.maven.DefaultMaven.execute ([1mDefaultMaven.java:105[m)
+    [1mat[m org.apache.maven.cli.MavenCli.execute ([1mMavenCli.java:957[m)
+    [1mat[m org.apache.maven.cli.MavenCli.doMain ([1mMavenCli.java:289[m)
+    [1mat[m org.apache.maven.cli.MavenCli.main ([1mMavenCli.java:193[m)
+    [1mat[m jdk.internal.reflect.DirectMethodHandleAccessor.invoke ([1mDirectMethodHandleAccessor.java:104[m)
+    [1mat[m java.lang.reflect.Method.invoke ([1mMethod.java:565[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced ([1mLauncher.java:282[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launch ([1mLauncher.java:225[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode ([1mLauncher.java:406[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.main ([1mLauncher.java:347[m)
+    [1mat[m jdk.internal.reflect.DirectMethodHandleAccessor.invoke ([1mDirectMethodHandleAccessor.java:104[m)
+    [1mat[m java.lang.reflect.Method.invoke ([1mMethod.java:565[m)
+    [1mat[m org.apache.maven.wrapper.BootstrapMainStarter.start ([1mBootstrapMainStarter.java:39[m)
+    [1mat[m org.apache.maven.wrapper.WrapperExecutor.execute ([1mWrapperExecutor.java:122[m)
+    [1mat[m org.apache.maven.wrapper.MavenWrapperMain.main ([1mMavenWrapperMain.java:61[m)
+[1mCaused by[m: org.apache.maven.plugin.MojoExecutionException: [1;31mApplication finished with exit code: 1[m
+    [1mat[m org.springframework.boot.maven.RunMojo.runWithForkedJvm ([1mRunMojo.java:101[m)
+    [1mat[m org.springframework.boot.maven.AbstractRunMojo.doRunWithForkedJvm ([1mAbstractRunMojo.java:296[m)
+    [1mat[m org.springframework.boot.maven.AbstractRunMojo.run ([1mAbstractRunMojo.java:261[m)
+    [1mat[m org.springframework.boot.maven.AbstractRunMojo.execute ([1mAbstractRunMojo.java:233[m)
+    [1mat[m org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo ([1mDefaultBuildPluginManager.java:137[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:210[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:156[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:148[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:117[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:81[m)
+    [1mat[m org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build ([1mSingleThreadedBuilder.java:56[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleStarter.execute ([1mLifecycleStarter.java:128[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:305[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:192[m)
+    [1mat[m org.apache.maven.DefaultMaven.execute ([1mDefaultMaven.java:105[m)
+    [1mat[m org.apache.maven.cli.MavenCli.execute ([1mMavenCli.java:957[m)
+    [1mat[m org.apache.maven.cli.MavenCli.doMain ([1mMavenCli.java:289[m)
+    [1mat[m org.apache.maven.cli.MavenCli.main ([1mMavenCli.java:193[m)
+    [1mat[m jdk.internal.reflect.DirectMethodHandleAccessor.invoke ([1mDirectMethodHandleAccessor.java:104[m)
+    [1mat[m java.lang.reflect.Method.invoke ([1mMethod.java:565[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced ([1mLauncher.java:282[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launch ([1mLauncher.java:225[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode ([1mLauncher.java:406[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.main ([1mLauncher.java:347[m)
+    [1mat[m jdk.internal.reflect.DirectMethodHandleAccessor.invoke ([1mDirectMethodHandleAccessor.java:104[m)
+    [1mat[m java.lang.reflect.Method.invoke ([1mMethod.java:565[m)
+    [1mat[m org.apache.maven.wrapper.BootstrapMainStarter.start ([1mBootstrapMainStarter.java:39[m)
+    [1mat[m org.apache.maven.wrapper.WrapperExecutor.execute ([1mWrapperExecutor.java:122[m)
+    [1mat[m org.apache.maven.wrapper.MavenWrapperMain.main ([1mMavenWrapperMain.java:61[m)
+[[1;31mERROR[m] 
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

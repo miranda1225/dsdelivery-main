@@ -1,0 +1,15 @@
+# Java
+target/
+*.class
+
+# Node.js
+node_modules/
+build/
+
+# Mac
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+

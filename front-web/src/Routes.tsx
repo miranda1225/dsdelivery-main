@@ -1,22 +1,20 @@
-import { BrowserRouter, Route, Switch } from "react-router-dom";
-import Home from "./Home";
-import Navbar from "./Navbar";
-import Orders from "./Orders";
+import React from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import Orders from "./pages/Orders";
+import Products from "./pages/Products";
+import Navbar from "./pages/Navbar";
 
-function Routes() {
+export default function AppRoutes() {
   return (
     <BrowserRouter>
       <Navbar />
-      <Switch>
-        <Route path="/orders">
-          <Orders/>
-        </Route>
-        <Route path="/">
-          <Home />
-        </Route>
-      </Switch>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/orders" element={<Orders />} />
+        <Route path="/products" element={<Products />} />
+      </Routes>
     </BrowserRouter>
   );
 }
 
-export default Routes;
